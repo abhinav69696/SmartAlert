@@ -16,7 +16,7 @@
   "devDependencies": {
     "eslint": "^9.39.5",
     "eslint-plugin-react": "^7.37.5",
-    "vite": "^8.4.5"
+    "vite": "^8.4.6"
   },
   "private": true
 }
